@@ -6,11 +6,11 @@
 
 ## ⭐ المشروع النهائي: مجلد [`jehad/`](jehad)
 
-| المسار | المحتوى |
+| المجلد | المحتوى |
 |---|---|
-| [`jehad/Rental_project/`](jehad/Rental_project) | الكود الكامل (Visual Studio 2022 / .NET 8 WinForms) + سكربتات قاعدة البيانات — راجع [README](jehad/Rental_project/README.md) |
-| `jehad/كتاب_مشروع_إدارة_العقارات.docx` | كتاب مشروع التخرج (5 أبواب، 23 شكلاً، 23 جدولاً) بنفس تنسيق كتاب مشروع حصر الأصول |
-| [`jehad/diagrams/`](jehad/diagrams) | المخططات بصيغة PNG (المعمارية، حالات الاستخدام، النشاط، الحالة، ERD، الفئات، السياق، التنقل) |
+| [`jehad/قاعدة_البيانات/`](jehad/قاعدة_البيانات) | ملف واحد `RentalDB.sql`: إنشاء القاعدة + البيانات التجريبية + الصور التوضيحية |
+| [`jehad/المشروع/`](jehad/المشروع) | الكود الكامل (Visual Studio 2022 / .NET 8 WinForms) — راجع [README](jehad/المشروع/README.md) |
+| [`jehad/الكتاب/`](jehad/الكتاب) | كتاب مشروع التخرج وقائمة الاختبار (Word + معاينة PDF)، ومجلد `الصور` (المخططات ولقطات الشاشة) |
 
 > لتنزيله على سطح المكتب باسم `jehad`:
 > `git clone -b claude/property-rental-management-system-r72547 https://github.com/ESMAILMH/bildingMS.git C:\Users\thinkpad\Desktop\jehad_repo`
@@ -26,7 +26,7 @@
 | [`docs/03_System_Design.md`](docs/03_System_Design.md) | تصميم النظام: المعمارية ثلاثية الطبقات، مخطط الأصناف، مخططات التتابع والنشاط، الشاشات، التقارير |
 | [`docs/04_Implementation_Testing.md`](docs/04_Implementation_Testing.md) | التنفيذ والاختبار: هيكل الحل في Visual Studio، أمثلة كود ADO.NET، حالات الاختبار، هيكل كتاب المشروع |
 
-> سكربتات قاعدة البيانات النهائية في `jehad/Rental_project/Database` (حلّت محل مسودة المرحلة الأولى).
+> سكربت قاعدة البيانات النهائي في `jehad/قاعدة_البيانات/RentalDB.sql` (حلّ محل مسودة المرحلة الأولى).
 
 ## التقنيات
 
